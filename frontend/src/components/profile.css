@@ -1,0 +1,38 @@
+.profile-container {
+ width: 620px;
+  margin: 32px auto;
+  padding: 22px;
+  background: linear-gradient(180deg,#ffffff,#fbfdff);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(2,6,23,0.06);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+ 
+}
+
+.profile-container h2 {
+  margin: 0;
+  color: #111827;
+}
+
+.profile-head{ display:flex; align-items:center; gap:12px }
+.profile-sub{ color:#6b7280; font-size:0.9rem }
+
+.profile-container label {
+  font-weight: 700;
+  margin-bottom: 6px;
+  display: block;
+  color: #555;
+}
+.profile-row{ display:flex; flex-direction:column; gap:8px }
+.inline-edit{ display:flex; gap:10px; align-items:center }
+.inline-edit input{ padding:8px 10px; border-radius:8px; border:1px solid #e6eef8; outline:none }
+.inline-edit .value{ font-weight:600 }
+.inline-edit .muted{ color:#6b7280 }
+.edit-btn, .save-btn{width: 10%; padding:2px 2px; border-radius:8px; border:none; cursor:pointer; color:#fff }
+.edit-btn{ background:linear-gradient(90deg,#60a5fa,#3b82f6) }
+.edit-btn:hover{ transform:translateY(-2px) }
+.save-btn{display: flex;gap: 10px;width: 12%;padding: 4px; background:linear-gradient(90deg,#34d399,#10b981) }
+.save-btn:hover{ transform:translateY(-2px) }

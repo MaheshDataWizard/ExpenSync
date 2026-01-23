@@ -1,0 +1,572 @@
+
+.section{
+   
+  display: flex;}
+  
+section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    color: #222;
+}
+
+.expense {
+  max-width: 650px;
+  width: 100%;
+  border: 1px solid #e0e0e0;
+  border-radius: 15px;
+  padding: 28px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  background: linear-gradient(135deg, #ffffff 0%, #fbfcfd 100%);
+  box-sizing: border-box;
+}
+
+.category-progress{
+  border: 1px solid rgb(223, 218, 218);
+  width: 100%;
+  height: 60vh;
+  border-radius: 15px ;
+  padding: 15px;
+  max-width: 340px;
+  box-sizing: border-box;
+}
+.category-progress:hover{
+  background: linear-gradient(135deg, #f0f8ff 0%, #e6f3ff 100%);
+  padding: 10px;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+/* 
+.expense{
+    border: 1px solid rgb(255, 206, 206);
+    border-radius: 10px;
+    height: auto;
+    width: 25vw;
+    display: inline-block;
+    padding: 18px;
+ 
+    margin: 5%;
+    margin-left: 30%;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.8);
+    background-color: rgb(255, 252, 252);
+
+} */
+  .expense:hover{
+      background: linear-gradient(135deg, #fcf2e2 0%, #fefdee 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+  }
+
+/* Icon styling for FA icons used in headers */
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #eef6ff;
+  color: #2b6fa6;
+  font-size: 20px;
+}
+.icon.small {
+  width: 40px;
+  height: 40px;
+  font-size: 18px;
+}
+
+.forms p{
+    color: #1b1a1a;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 25px;
+    text-align: center;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+.forms{
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+    margin-top: 10px;
+    height: auto;
+    
+   
+}
+.Horizontal {
+  display: grid;
+  grid-template-columns: 1fr minmax(480px, 650px) 360px;
+  gap: 100px;
+  align-items: start;
+  margin-top: 30px;
+  width: 90%;
+  
+}
+
+.expense {
+  grid-column: 2; /* center column */
+}
+.category-progress {
+  grid-column: 3; /* right column */
+}
+
+
+/* .category-progress{
+  border: 1px solid rgb(255, 206, 206);
+    border-radius: 10px;
+    height: auto;
+    width: 25vw;
+    margin-top: 20px;
+  padding: 10px;
+} */
+.category-bar {
+  margin-bottom: 12px;
+}
+
+.category-label {
+  font-size: 14px;
+  margin-bottom: 5px;
+   padding: 10px;
+}
+
+.progress-container {
+  background: #eee;
+  height: 12px;
+  border-radius: 10px;
+  overflow: hidden;
+ 
+}
+
+.progress-fill {
+  height: 100%;
+  transition: width 0.4s ease-in-out;
+  border-radius: 10px;
+}
+
+li{
+    padding: 5px;
+    list-style: none;
+}
+
+.list{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.search-input {
+  width: 100%;
+  max-width: 400px;
+  padding: 12px 20px;
+  margin-bottom: 20px;
+  border: 2px solid #e1e5e9;
+  border-radius: 25px;
+  outline: none;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  background-color: #fff;
+}
+
+.search-input:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 8px rgba(74, 144, 226, 0.3);
+}
+
+.expense-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 20px;
+}
+
+.expense-item {
+  padding: 10px;
+  border-radius: 25px;
+  background: #f5f5f5;
+}
+
+.expense-item.highlight {
+  background-color: #f2ff8d;
+  border: 1px solid #ccc;
+  font-weight: bold;
+}
+
+
+.transaction-box {
+  background: linear-gradient(135deg, #ffffff 0%, #f9f9f9 100%);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  overflow-y: auto;
+  height: 80vh;
+  transition: all 0.3s ease;
+}
+
+.transaction-box:hover {
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.transaction-box table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 450px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.transaction-box th,
+.transaction-box td {
+  text-align: left;
+  padding: 8px 10px;
+  font-size: 1rem;
+  border-bottom: 1px solid #e0e0e0;
+  vertical-align: middle;
+}
+
+.transaction-box th {
+  color: #333;
+  font-weight: 600;
+  background: linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.transaction-box tr:hover {
+  background-color: #f8f9fa;
+}
+
+.amount {
+  color: rgb(192, 94, 49);
+  font-weight: bold;
+}
+
+.delete-btn {
+  background-color: #e74c3c;
+  width: 50%;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.delete-btn:hover {
+  background-color: #c0392b;
+}
+
+label{
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: #313131;
+    display: block;
+}
+.description{
+    padding: 12px 15px;
+    border: 2px solid #e1e5e9;
+    border-radius: 25px;
+    width: 100%;
+    outline: none;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    background-color: #fff;
+}
+
+.description:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 8px rgba(74, 144, 226, 0.3);
+}
+.selects{
+    padding: 12px 15px;
+    border: 2px solid #e1e5e9;
+    border-radius: 25px;
+    width: 100%;
+    outline: none;
+    font-size: 1rem;
+    background-color: #fff;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.selects:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 8px rgba(74, 144, 226, 0.3);
+}
+input.Amount{
+    padding: 12px 15px;
+    border: 2px solid #e1e5e9;
+    border-radius: 25px;
+    width: 100%;
+    outline: none;
+    font-size: 1rem;
+    background-color: #fff;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input.Amount:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 8px rgba(74, 144, 226, 0.3);
+}
+
+button{
+    padding: 14px 30px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    background: linear-gradient(135deg, #4a90e2 0%, #357abd 100%);
+    color: white;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(74, 144, 226, 0.3);
+    margin-top: 10px;
+    width: 100%;
+}
+
+button:hover{
+    background: linear-gradient(135deg, #357abd 0%, #2c5aa0 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(74, 144, 226, 0.4);
+}
+.line{
+    border: none;
+    height: 2px;
+    background: linear-gradient(90deg, transparent 0%, #e0e0e0 20%, #e0e0e0 80%, transparent 100%);
+    width: 80%;
+    margin: 40px auto;
+}
+
+.AmountDisplay{
+    display: flex;
+
+  /* Zebra rows for better readability */
+  .transaction-box tbody tr:nth-child(even) {
+    background: #fbfbfb;
+  }
+
+  .transaction-box thead th {
+    background: linear-gradient(90deg,#f3f4f6,#ececec);
+  }
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+    width: 100%;
+}
+.total{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+.totalAmount, .totalExpense{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background: linear-gradient(135deg, #ffffff 0%, #f9f9f9 100%);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    min-width: 200px;
+    outline: none;
+    gap: 10px;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+.totalAmount:hover, .totalExpense:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+
+input{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    font-size: larger;
+    outline: none;
+    border: none;
+    width: 60%;    
+    
+
+}
+#totalInput{
+    border-radius: 20px;
+    border:none;
+    width: 50%;
+    padding: 5px;
+    font-weight: 500;
+    
+    
+
+}
+.quote {
+  display: flex;
+  justify-content: center;   
+  align-items: center;
+  color: #000000;
+  font-size: larger;
+  font-style: oblique;
+  text-decoration: underline;
+  padding: 30px;
+  margin-top: 150px;
+  margin-bottom: 30px;
+  
+}
+
+/* Background overlay */
+.overlay {
+  position: fixed;
+  inset: 0;
+  top: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+}
+
+/* Popup box */
+.popup {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 300px;
+  height:20vh;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Message text */
+.popup-message {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Button container */
+.popup-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+/* Basic button style */
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Cancel button */
+.cancel-btn {
+  background-color: #ddd;
+}
+
+/* Confirm button */
+.confirm-btn {
+  background-color: #e53935;
+  color: white;
+}
+
+
+
+@media (max-width: 1024px) {
+  .transaction-box {
+    max-width: 90%;
+  }
+  .expense,
+  .category-progress {
+    width: 100%;
+    max-width: 450px;
+  }
+  .Horizontal {
+    gap: 20px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .Horizontal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  .expense,
+  .category-progress {
+    max-width: 90%;
+  }
+  .forms p {
+    font-size: 1.2rem;
+  }
+  .transaction-box {
+    max-height: 50vh;
+    padding: 20px;
+  }
+  .total {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .AmountDisplay {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .forms p {
+    font-size: 1rem;
+  }
+  .description,
+  .selects,
+  input.Amount,
+  #totalInput {
+    max-width: 100%;
+    font-size: 0.9rem;
+    padding: 10px 12px;
+  }
+  .transaction-box {
+    padding: 15px;
+    max-height: 40vh;
+  }
+  .transaction-box th,
+  .transaction-box td {
+    font-size: 0.8rem;
+    padding: 10px 8px;
+  }
+  .quote {
+    font-size: 0.9rem;
+    padding: 15px;
+  }
+  .totalAmount, .totalExpense {
+    min-width: 120px;
+    padding: 15px;
+  }
+}
+
+
+
